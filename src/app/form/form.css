@@ -1,0 +1,48 @@
+#contact{
+    background-color: #f8f9fa;
+    padding: 60px 20px;
+}
+
+#contact h2{
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.contact-form{
+    max-width: 700px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.contact-form label{
+    font-weight: 600;
+    color: #444;
+}
+
+.contact-form .form-control{
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.contact-form .form-control:focus{
+    border-color: #d4af37;
+    box-shadow: 0 0 8px rgba(212,175,55,0.4);
+}
+
+.contact-form button{
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 30px;
+    transition: 0.3s;
+}
+
+.contact-form button:hover{
+    background-color: #d4af37;
+    color: black;
+}

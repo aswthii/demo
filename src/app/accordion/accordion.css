@@ -1,0 +1,68 @@
+/* Accordion Section */
+.accordion{
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+/* Accordion Item */
+.accordion-item{
+    border: none;
+    margin-bottom: 15px;
+    border-radius: 12px !important;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Accordion Header */
+.accordion-button{
+    background-color: #212529;
+    color: #d4af37;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 18px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.accordion-button:hover{
+    background-color: #343a40;
+    color: white;
+}
+
+/* Open Accordion */
+.accordion-button:not(.collapsed){
+    background-color: #d4af37;
+    color: black;
+    box-shadow: none;
+}
+
+/* Remove Blue Border */
+.accordion-button:focus{
+    box-shadow: none;
+    border: none;
+}
+
+/* Accordion Body */
+.accordion-body{
+    background-color: #f8f9fa;
+    color: #444;
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+    padding: 20px;
+}
+
+/* Rounded Corners */
+.accordion-button,
+.accordion-body{
+    border-radius: 12px;
+}
+
+/* Custom Arrow Color */
+.accordion-button::after{
+    filter: brightness(0) invert(1);
+}
+
+.accordion-button:not(.collapsed)::after{
+    filter: brightness(0);
+}
